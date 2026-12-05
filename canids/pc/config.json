@@ -1,0 +1,171 @@
+{
+  "window": 32,
+  "stride": 8,
+  "nfeat": 21,
+  "task": "binary",
+  "n_out": 1,
+  "n_blocks": 20,
+  "blocks": {
+    "DoS_dataset.csv": {
+      "val": [
+        0,
+        6,
+        11
+      ],
+      "test": [
+        3,
+        8,
+        14
+      ]
+    },
+    "Fuzzy_dataset.csv": {
+      "val": [
+        0,
+        6,
+        12
+      ],
+      "test": [
+        3,
+        9,
+        15
+      ]
+    },
+    "gear_dataset.csv": {
+      "val": [
+        0,
+        6,
+        12
+      ],
+      "test": [
+        3,
+        9,
+        15
+      ]
+    },
+    "RPM_dataset.csv": {
+      "val": [
+        0,
+        6,
+        13
+      ],
+      "test": [
+        3,
+        10,
+        16
+      ]
+    },
+    "normal_run_data.txt": {
+      "val": [
+        0,
+        8,
+        15
+      ],
+      "test": [
+        4,
+        11,
+        19
+      ]
+    }
+  },
+  "replay_test_ranges": {
+    "DoS_dataset.csv": [
+      [
+        0.15,
+        0.2
+      ],
+      [
+        0.4,
+        0.45
+      ],
+      [
+        0.7,
+        0.75
+      ]
+    ],
+    "Fuzzy_dataset.csv": [
+      [
+        0.15,
+        0.2
+      ],
+      [
+        0.45,
+        0.5
+      ],
+      [
+        0.75,
+        0.8
+      ]
+    ],
+    "gear_dataset.csv": [
+      [
+        0.15,
+        0.2
+      ],
+      [
+        0.45,
+        0.5
+      ],
+      [
+        0.75,
+        0.8
+      ]
+    ],
+    "RPM_dataset.csv": [
+      [
+        0.15,
+        0.2
+      ],
+      [
+        0.5,
+        0.55
+      ],
+      [
+        0.8,
+        0.85
+      ]
+    ],
+    "normal_run_data.txt": [
+      [
+        0.2,
+        0.25
+      ],
+      [
+        0.55,
+        0.6
+      ],
+      [
+        0.95,
+        1.0
+      ]
+    ]
+  },
+  "features": "11 ID bits (b10..b0), dlc/8, data[i]/255 (0 if i>=dlc), log1p(dt_ms)/5",
+  "quant": {
+    "in_scale": 0.003921568859368563,
+    "in_zp": -128,
+    "out_scale": 0.00390625,
+    "out_zp": -128
+  },
+  "results": {
+    "task": "binary",
+    "window": 32,
+    "stride_train": 8,
+    "best_val_threshold": 0.35,
+    "test_f1_float": 0.9997503510688095,
+    "test_f1_float_subset": 0.9996164663768857,
+    "test_f1_int8_subset": 0.9996164663768857,
+    "float_int8_agreement": 1.0
+  },
+  "rf_results": {
+    "val": {
+      "macro_f1": 0.99926296263001,
+      "attack_vs_normal_f1": 0.9992116406883503
+    },
+    "test": {
+      "macro_f1": 0.9994861152362391,
+      "attack_vs_normal_f1": 0.9994846654950514
+    },
+    "total_nodes": 11048,
+    "approx_c_flash_kB": 129.5
+  }
+}
