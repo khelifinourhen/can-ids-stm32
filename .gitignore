@@ -1,0 +1,22 @@
+# dataset and generated data
+*.csv
+*.txt
+!requirements.txt
+*.npy
+*.zip
+blocks/
+# trained model artifacts (regenerate with the notebook)
+*.tflite
+*.h5
+*.keras
+# STM32CubeIDE build output
+Debug/
+Release/
+*.elf
+*.map
+*.o
+*.d
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
